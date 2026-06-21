@@ -1,0 +1,58 @@
+{
+  "onboarding": {
+    "selectCountryPrompt": "Selecciona tu país para definir tu idioma y encontrar servicios cerca de ti",
+    "selectCityPrompt": "Selecciona tu ciudad"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "back": "Atrás",
+    "retry": "Reintentar",
+    "selectCity": "Seleccionar ciudad",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "email": "Correo",
+    "password": "Contraseña",
+    "fullName": "Nombre completo",
+    "logout": "Cerrar sesión",
+    "noAccount": "¿No tienes cuenta? Regístrate",
+    "haveAccount": "¿Ya tienes cuenta? Inicia sesión"
+  },
+  "home": {
+    "bookService": "Reservar lavado",
+    "vehicleType": "Tipo de vehículo",
+    "pickupAddress": "Dirección de recogida",
+    "scheduledTime": "Hora programada",
+    "confirmBooking": "Confirmar reserva",
+    "estimatedPrice": "Precio estimado"
+  },
+  "tracking": {
+    "title": "Tu técnico",
+    "waitingForTechnician": "Buscando un técnico cerca de ti...",
+    "enRoute": "El técnico está en camino",
+    "inProgress": "Servicio en progreso",
+    "completed": "Servicio completado",
+    "chat": "Chat"
+  },
+  "history": {
+    "title": "Historial de reservas",
+    "empty": "Aún no hay reservas",
+    "leaveReview": "Dejar una reseña"
+  },
+  "technician": {
+    "jobs": "Mis trabajos",
+    "available": "Disponible",
+    "unavailable": "No disponible",
+    "earnings": "Ganancias",
+    "todayRoute": "Ruta de hoy",
+    "uploadBefore": "Subir foto de antes",
+    "uploadAfter": "Subir foto de después",
+    "startJob": "Iniciar trabajo",
+    "completeJob": "Completar trabajo"
+  }
+}

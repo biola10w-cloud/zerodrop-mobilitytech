@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "registerSuccess": "Account created successfully",
+    "loginSuccess": "Logged in successfully",
+    "invalidCredentials": "Invalid email or password",
+    "emailInUse": "This email is already registered"
+  },
+  "booking": {
+    "created": "Booking created successfully",
+    "notFound": "Booking not found",
+    "assigned": "A technician has been assigned to your booking",
+    "cancelled": "Booking cancelled"
+  },
+  "city": {
+    "notSupported": "This city is not yet supported"
+  },
+  "payment": {
+    "success": "Payment received",
+    "failed": "Payment failed"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "onboarding": {
+    "selectCountryPrompt": "Sélectionnez votre pays pour définir votre langue et trouver des services près de chez vous",
+    "selectCityPrompt": "Sélectionnez votre ville"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "back": "Retour",
+    "retry": "Réessayer",
+    "selectCity": "Choisir une ville",
+    "selectLanguage": "Choisir une langue"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "email": "Email",
+    "password": "Mot de passe",
+    "fullName": "Nom complet",
+    "logout": "Se déconnecter",
+    "noAccount": "Pas de compte ? Inscrivez-vous",
+    "haveAccount": "Déjà un compte ? Connectez-vous"
+  },
+  "home": {
+    "bookService": "Réserver un lavage",
+    "vehicleType": "Type de véhicule",
+    "pickupAddress": "Adresse de prise en charge",
+    "scheduledTime": "Heure prévue",
+    "confirmBooking": "Confirmer la réservation",
+    "estimatedPrice": "Prix estimé"
+  },
+  "tracking": {
+    "title": "Votre technicien",
+    "waitingForTechnician": "Recherche d'un technicien à proximité...",
+    "enRoute": "Le technicien est en route",
+    "inProgress": "Service en cours",
+    "completed": "Service terminé",
+    "chat": "Discussion"
+  },
+  "history": {
+    "title": "Historique des réservations",
+    "empty": "Aucune réservation pour le moment",
+    "leaveReview": "Laisser un avis"
+  },
+  "technician": {
+    "jobs": "Mes missions",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "earnings": "Revenus",
+    "todayRoute": "Itinéraire du jour",
+    "uploadBefore": "Téléverser photo avant",
+    "uploadAfter": "Téléverser photo après",
+    "startJob": "Démarrer la mission",
+    "completeJob": "Terminer la mission"
+  }
+}

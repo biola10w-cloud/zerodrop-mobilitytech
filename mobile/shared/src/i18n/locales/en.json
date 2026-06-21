@@ -1,0 +1,58 @@
+{
+  "onboarding": {
+    "selectCountryPrompt": "Select your country to set your language and find services near you",
+    "selectCityPrompt": "Select your city"
+  },
+  "common": {
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "back": "Back",
+    "retry": "Retry",
+    "selectCity": "Select city",
+    "selectLanguage": "Select language"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "logout": "Log out",
+    "noAccount": "Don't have an account? Sign up",
+    "haveAccount": "Already have an account? Log in"
+  },
+  "home": {
+    "bookService": "Book a wash",
+    "vehicleType": "Vehicle type",
+    "pickupAddress": "Pickup address",
+    "scheduledTime": "Scheduled time",
+    "confirmBooking": "Confirm booking",
+    "estimatedPrice": "Estimated price"
+  },
+  "tracking": {
+    "title": "Your technician",
+    "waitingForTechnician": "Finding a technician near you...",
+    "enRoute": "Technician is on the way",
+    "inProgress": "Service in progress",
+    "completed": "Service completed",
+    "chat": "Chat"
+  },
+  "history": {
+    "title": "Booking history",
+    "empty": "No bookings yet",
+    "leaveReview": "Leave a review"
+  },
+  "technician": {
+    "jobs": "My jobs",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "earnings": "Earnings",
+    "todayRoute": "Today's route",
+    "uploadBefore": "Upload before photo",
+    "uploadAfter": "Upload after photo",
+    "startJob": "Start job",
+    "completeJob": "Complete job"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "ZeroDrop",
+    "slug": "zerodrop-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0B5E59"
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "app.zerodrop.customer" },
+    "android": { "package": "app.zerodrop.customer" },
+    "extra": {
+      "apiBaseUrl": "http://localhost:4000/api",
+      "socketUrl": "http://localhost:4000"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        { "locationAlwaysAndWhenInUsePermission": "Allow ZeroDrop to use your location to find your pickup address." }
+      ]
+    ]
+  }
+}

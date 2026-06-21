@@ -1,0 +1,58 @@
+{
+  "onboarding": {
+    "selectCountryPrompt": "Yan orílẹ̀-èdè rẹ láti ṣètò èdè rẹ àti láti rí àwọn iṣẹ́ tó wà nítòsí rẹ",
+    "selectCityPrompt": "Yan ìlú rẹ"
+  },
+  "common": {
+    "loading": "Ń ṣiṣẹ́...",
+    "cancel": "Fagilé",
+    "confirm": "Jẹ́rìí sí",
+    "save": "Fi pamọ́",
+    "back": "Padà",
+    "retry": "Tún gbìyànjú",
+    "selectCity": "Yan ìlú",
+    "selectLanguage": "Yan èdè"
+  },
+  "auth": {
+    "login": "Wọlé",
+    "register": "Dá account",
+    "email": "Imeèlì",
+    "password": "Ọ̀rọ̀ìpamọ́",
+    "fullName": "Orúkọ kíkún",
+    "logout": "Jáde",
+    "noAccount": "Kò ní account? Forúkọsílẹ̀",
+    "haveAccount": "Ó ti ní account? Wọlé"
+  },
+  "home": {
+    "bookService": "Fipamọ́ ìfọ̀nà",
+    "vehicleType": "Irúfẹ́ ọkọ̀",
+    "pickupAddress": "Àdírẹ́sì ìmúwá",
+    "scheduledTime": "Àkókò tí a yàn",
+    "confirmBooking": "Jẹ́rìí ìfipamọ́",
+    "estimatedPrice": "Iye owó tí a fojú díwọ̀n"
+  },
+  "tracking": {
+    "title": "Onímọ̀-ẹ̀rọ rẹ",
+    "waitingForTechnician": "Ń wá onímọ̀-ẹ̀rọ nítòsí rẹ...",
+    "enRoute": "Onímọ̀-ẹ̀rọ ń bọ̀",
+    "inProgress": "Iṣẹ́ ń lọ lọ́wọ́",
+    "completed": "Iṣẹ́ ti parí",
+    "chat": "Ìbánisọ̀rọ̀"
+  },
+  "history": {
+    "title": "Ìtàn ìfipamọ́",
+    "empty": "Kò sí ìfipamọ́ kankan síbẹ̀",
+    "leaveReview": "Fi ìmọ̀ràn sílẹ̀"
+  },
+  "technician": {
+    "jobs": "Àwọn iṣẹ́ mi",
+    "available": "Wà",
+    "unavailable": "Kò sí",
+    "earnings": "Owó tí a jẹ́",
+    "todayRoute": "Ọ̀nà ti òní",
+    "uploadBefore": "Gbé fọ́tò ṣáájú sókè",
+    "uploadAfter": "Gbé fọ́tò lẹ́yìn sókè",
+    "startJob": "Bẹ̀rẹ̀ iṣẹ́",
+    "completeJob": "Parí iṣẹ́"
+  }
+}

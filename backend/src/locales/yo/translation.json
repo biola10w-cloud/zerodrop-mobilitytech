@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "registerSuccess": "Account ti dá silẹ̀ ní àṣeyọrí",
+    "loginSuccess": "Wíwọlé ní àṣeyọrí",
+    "invalidCredentials": "Imeèlì tàbí ọ̀rọ̀ìpamọ́ tí kò tọ́",
+    "emailInUse": "Imeèlì yìí ti forúkọsílẹ̀ tẹ́lẹ̀"
+  },
+  "booking": {
+    "created": "Ìfipamọ́ ti dá silẹ̀ ní àṣeyọrí",
+    "notFound": "A kò rí ìfipamọ́",
+    "assigned": "A ti yan onímọ̀-ẹ̀rọ kan fún ìfipamọ́ rẹ",
+    "cancelled": "Ìfipamọ́ ti fagilé"
+  },
+  "city": {
+    "notSupported": "A kò tíì ṣètìlẹ́yìn fún ìlú yìí"
+  },
+  "payment": {
+    "success": "A ti gba owó-sísan",
+    "failed": "Owó-sísan kùnà"
+  }
+}

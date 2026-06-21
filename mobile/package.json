@@ -1,0 +1,8 @@
+{
+  "name": "zerodrop-mobile",
+  "private": true,
+  "workspaces": ["shared", "customer-app", "technician-app"],
+  "overrides": {
+    "@types/react": "~18.2.79"
+  }
+}

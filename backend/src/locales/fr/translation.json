@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "registerSuccess": "Compte créé avec succès",
+    "loginSuccess": "Connexion réussie",
+    "invalidCredentials": "Email ou mot de passe invalide",
+    "emailInUse": "Cet email est déjà enregistré"
+  },
+  "booking": {
+    "created": "Réservation créée avec succès",
+    "notFound": "Réservation introuvable",
+    "assigned": "Un technicien a été assigné à votre réservation",
+    "cancelled": "Réservation annulée"
+  },
+  "city": {
+    "notSupported": "Cette ville n'est pas encore prise en charge"
+  },
+  "payment": {
+    "success": "Paiement reçu",
+    "failed": "Échec du paiement"
+  }
+}

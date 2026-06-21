@@ -1,0 +1,193 @@
+// ZeroDrop MobilityTech — Database Schema
+// PostgreSQL via Prisma ORM
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  CUSTOMER
+  TECHNICIAN
+  ADMIN
+}
+
+enum BookingStatus {
+  PENDING
+  ASSIGNED
+  EN_ROUTE
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+  DISPUTED
+}
+
+enum VehicleType {
+  SEDAN
+  SUV
+  TRUCK
+  MOTORCYCLE
+  VAN
+}
+
+model City {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  countryCode String
+  timezone    String
+  currency    String   @default("USD")
+  isActive    Boolean  @default(true)
+  centerLat   Float
+  centerLng   Float
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  users          User[]
+  bookings       Booking[]
+  technicians    TechnicianProfile[]
+  pricingPlans   CityPricing[]
+}
+
+model CityPricing {
+  id          String      @id @default(uuid())
+  cityId      String
+  city        City        @relation(fields: [cityId], references: [id])
+  vehicleType VehicleType
+  basePrice   Decimal
+  pricePerKm  Decimal     @default(0)
+  currency    String      @default("USD")
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  @@unique([cityId, vehicleType])
+}
+
+model Language {
+  id        String   @id @default(uuid())
+  code      String   @unique // e.g. "en", "es", "fr", "yo"
+  name      String
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model User {
+  id            String     @id @default(uuid())
+  email         String     @unique
+  phone         String?    @unique
+  passwordHash  String
+  role          UserRole   @default(CUSTOMER)
+  fullName      String
+  cityId        String?
+  city          City?      @relation(fields: [cityId], references: [id])
+  languageCode  String     @default("en")
+  isActive      Boolean    @default(true)
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+
+  refreshTokens RefreshToken[]
+  bookings      Booking[]        @relation("CustomerBookings")
+  technician    TechnicianProfile?
+  reviews       Review[]
+  chatMessages  ChatMessage[]
+}
+
+model RefreshToken {
+  id        String   @id @default(uuid())
+  token     String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  revoked   Boolean  @default(false)
+}
+
+model TechnicianProfile {
+  id               String   @id @default(uuid())
+  userId           String   @unique
+  user             User     @relation(fields: [userId], references: [id])
+  cityId           String
+  city             City     @relation(fields: [cityId], references: [id])
+  isAvailable      Boolean  @default(false)
+  currentLat       Float?
+  currentLng       Float?
+  performanceScore Float    @default(5.0)
+  totalJobsDone    Int      @default(0)
+  vehicleEquipped  Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  bookings Booking[] @relation("TechnicianBookings")
+  earnings Earning[]
+}
+
+model Booking {
+  id            String        @id @default(uuid())
+  customerId    String
+  customer      User          @relation("CustomerBookings", fields: [customerId], references: [id])
+  technicianId  String?
+  technician    TechnicianProfile? @relation("TechnicianBookings", fields: [technicianId], references: [id])
+  cityId        String
+  city          City          @relation(fields: [cityId], references: [id])
+  vehicleType   VehicleType
+  status        BookingStatus @default(PENDING)
+  scheduledAt   DateTime
+  locationLat   Float
+  locationLng   Float
+  address       String
+  price         Decimal
+  currency      String        @default("USD")
+  beforePhotoUrl String?
+  afterPhotoUrl  String?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  payment       Payment?
+  review        Review?
+  chatMessages  ChatMessage[]
+}
+
+model Payment {
+  id              String   @id @default(uuid())
+  bookingId       String   @unique
+  booking         Booking  @relation(fields: [bookingId], references: [id])
+  stripePaymentId String   @unique
+  amount          Decimal
+  currency        String
+  status          String
+  createdAt       DateTime @default(now())
+}
+
+model Earning {
+  id           String   @id @default(uuid())
+  technicianId String
+  technician   TechnicianProfile @relation(fields: [technicianId], references: [id])
+  bookingId    String   @unique
+  amount       Decimal
+  payoutStatus String   @default("PENDING")
+  createdAt    DateTime @default(now())
+}
+
+model Review {
+  id         String   @id @default(uuid())
+  bookingId  String   @unique
+  booking    Booking  @relation(fields: [bookingId], references: [id])
+  customerId String
+  customer   User     @relation(fields: [customerId], references: [id])
+  rating     Int
+  comment    String?
+  createdAt  DateTime @default(now())
+}
+
+model ChatMessage {
+  id        String   @id @default(uuid())
+  bookingId String
+  booking   Booking  @relation(fields: [bookingId], references: [id])
+  senderId  String
+  sender    User     @relation(fields: [senderId], references: [id])
+  message   String
+  createdAt DateTime @default(now())
+}

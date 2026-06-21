@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "ZeroDrop Technician",
+    "slug": "zerodrop-technician",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0B5E59"
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "app.zerodrop.technician" },
+    "android": { "package": "app.zerodrop.technician" },
+    "extra": {
+      "apiBaseUrl": "http://localhost:4000/api",
+      "socketUrl": "http://localhost:4000"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "ZeroDrop needs your location to dispatch nearby jobs and share live tracking with customers.",
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}
